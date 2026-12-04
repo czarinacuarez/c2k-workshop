@@ -4,7 +4,7 @@ import Counter from "./Counter.jsx";
 const NAME = "Czarina Cuarez hehehe";
 const COURSE = "BS Computer Engineering, NU Fairview";
 const BIO =
-  "I build things from circuits to cloud. Today I deployed this page to AWS with Terraform.";
+  "I'm nearby done with my hosted Lab 04 for NU FV's C2C Workshop.";
 
 // Your photo: put a file in app/public/ (e.g. me.jpg) and write "/me.jpg",
 // or use your GitHub picture: "https://github.com/YOUR-USERNAME.png"
