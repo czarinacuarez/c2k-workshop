@@ -22,6 +22,10 @@ def get_table():
     return _table
 
 
+# whenever we open the frontend page, we want to increment the counter and return the new value.
+# the API Gateway calls this function once per request to GET /count.
+# our lambda is connected to the API Gateway in backend.tf, and the API Gateway is connected to the frontend in frontend.tf.
+
 def handler(event, context):
     # One atomic step in DynamoDB: "visits = visits + 1, then tell me the result".
     # Atomic means two visitors at the same moment can never get the same number.
